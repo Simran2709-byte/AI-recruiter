@@ -1,3 +1,8 @@
 AI- powered recruitment platform design .
+## 🎨 Design Reference
 
-DESIGN PDF : See AI RECRUITER.design.pdf in this  repository.
+The UI/UX design for this project is created in Canva.
+
+👉 Please refer to:  AI RECRUITER.design.pdf in this  repository.
+
+
